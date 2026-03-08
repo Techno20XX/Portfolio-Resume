@@ -1,0 +1,201 @@
+*{
+    font-family:sans-serif;
+    white-space:nowrap;
+    font-size:10px;
+    
+}
+html{ 
+  width:100%;
+  height:100%;
+}
+
+body{
+     width:100%;
+     height:100%;
+     background-repeat:no-repeat;
+     
+     
+}
+
+h1{background-color:blue;
+    color:white;
+    text-align: center;
+    text-transform:uppercase;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    border-radius: 20px;
+    width: 70%;
+    margin: auto;
+    border: 2px solid white;
+    
+    
+}
+     
+h2{
+    display:flex;
+    height: fit-content;
+    width:fit-content;
+    padding-left: 25px;
+    padding-top:0px;
+    /* padding shortcut me T R B L 
+    clock wise hota hai  */
+    font-weight:bold;
+    text-transform: uppercase;
+    text-decoration:underline solid black;
+}
+
+  
+
+
+.address{
+    display: flex;
+    position: absolute;
+    top:54px;
+    transform:translateX(25px);
+    font-weight:normal;
+    text-transform: capitalize;
+    
+}
+.number{
+    display: flex;
+    position: absolute;
+    top:63px;
+    transform:translateX(25px);
+    font-weight:normal;
+    text-transform:capitalize;
+}
+
+#Email{
+    display: flex;
+    position: absolute;
+    top:75px;
+    transform:translateX(25px);
+    font-weight:normal;
+}
+#objective{
+    display: flex;
+    position: absolute;
+    top:88px;
+    transform:translateX(25px);
+    font-weight:bold;
+    text-transform: uppercase;
+    text-decoration:underline solid black;
+}
+
+.list1{
+    display: flex;
+    position: absolute;
+    top:102px;
+    left:34px;
+    /* left ka mtlb text left se right hoga jitna px badhaoge */
+    text-transform: capitalize;
+}
+
+.Qualification{
+    display: flex;
+    position: absolute;
+    top:115px;
+    transform:translateX(25px);
+    font-weight:bold;
+    text-transform: uppercase;
+    text-decoration:underline solid black;
+}
+.list2{
+    display: flex;
+    position: absolute;
+    top:129px;
+    left:34.5px;
+    text-transform:capitalize;
+}
+.list3{
+    display: flex;
+    position: absolute;
+    top:141px;
+    left:34.5px;
+    text-transform:capitalize;
+}
+.list4{
+    display: flex;
+    position: absolute;
+    top:153px;
+    left:34.5px;
+    text-transform:capitalize;
+}
+.Skills{
+    display: flex;
+    position: absolute;
+    top:166px;
+    transform:translateX(25px);
+    font-weight:bold;
+    text-transform: uppercase;
+    text-decoration:underline solid black;
+}
+.list5{
+    display: flex;
+    position: absolute;
+    top:180px;
+    left:34.5px;
+    text-transform:capitalize;
+}
+.list6{
+    display:flex;
+    position:absolute;
+    top:192.5px;
+    left:34.5px;
+    text-transform:capitalize;
+}
+.list7{
+    display:flex;
+    position:absolute;
+    top:205px;
+    left:34.5px;
+    text-transform:capitalize;
+}
+.Experience{
+    display: flex;
+    position: absolute;
+    top:220px;
+    transform:translateX(25px);
+    font-weight:bold;
+    text-transform: uppercase;
+    text-decoration:underline solid black;
+}
+.list8{
+    display:flex;
+    position:absolute;
+    top:235px;
+    left:34.5px;
+    text-transform:capitalize;
+}
+.list9{
+    display:flex;
+    position:absolute;
+    top:248px;
+    left:34.5px;
+    text-transform:capitalize;
+}
+.list10{
+    display:flex;
+    position:absolute;
+    top:261px;
+    left:34.5px;
+    text-transform:capitalize;
+}
+.personal{
+    display: flex;
+    position: absolute;
+    top:276px;
+    transform:translateX(25px);
+    font-weight:bold;
+    text-transform: uppercase;
+    text-decoration:underline solid black;
+}
+.table{
+    display:flex;
+    position:absolute;
+    top:299px;
+    left:34.5px;
+    text-transform:capitalize;
+    
+}
+ 
